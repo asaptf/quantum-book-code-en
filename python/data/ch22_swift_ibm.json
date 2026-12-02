@@ -1,0 +1,28 @@
+{
+  "description": "Chapter 22: a Bell pair submitted from Swift through the IBM Quantum REST API (sampler program, 1000 shots)",
+  "backend": "ibm_marrakesh",
+  "calibration": "2026-12-02T09:37:25Z",
+  "runs": [
+    {
+      "job_id": "dc7unaph8vic73c88230",
+      "created": "2026-12-02T09:58:04Z",
+      "selection": "lowest CZ error",
+      "qubits": [154, 155],
+      "cz_error": 0.0013,
+      "readout_error": [0.0055, 0.0511],
+      "prob_meas0_prep1": [0.0063, 0.0903],
+      "counts": {"00": 486, "01": 34, "10": 9, "11": 471},
+      "qpu_seconds": 2
+    },
+    {
+      "job_id": "dc7uonsqtr3c73bdarv0",
+      "created": "2026-12-02",
+      "selection": "lowest combined error of the CZ and both measurements",
+      "qubits": [5, 6],
+      "cz_error": 0.0014,
+      "readout_error": [0.0049, 0.0060],
+      "counts": {"00": 508, "01": 20, "10": 3, "11": 469},
+      "qpu_seconds": 2
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Swift
+.build/
+
+# Secrets: the IBM API key must not end up in the repository
+.env
+
+.DS_Store
