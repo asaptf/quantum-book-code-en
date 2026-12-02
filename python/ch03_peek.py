@@ -12,8 +12,8 @@ from qiskit_aer import AerSimulator
 sim = AerSimulator(seed_simulator=7)
 
 
-def run(qc: QuantumCircuit) -> dict:
-    return sim.run(qc, shots=1000).result().get_counts()
+def run(qc: QuantumCircuit, shots: int = 1000) -> dict:
+    return sim.run(qc, shots=shots).result().get_counts()
 
 
 # 1. Honest interference: H, H.

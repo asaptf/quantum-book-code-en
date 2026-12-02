@@ -84,10 +84,13 @@ def load_hardware() -> dict | None:
               "(to run on hardware: --hardware)\n")
         return None
     hw = json.loads(DATA.read_text())
+    # N was changed (exercise at the end of the chapter): the old hardware run does not fit
+    if any(len(next(iter(c))) != qc.num_qubits for c, qc in zip(hw["counts"], CIRCUITS)):
+        print("data/ch16_hardware.json was recorded for a different N: showing simulators only\n")
+        return None
     # The saved run must match the current circuits, otherwise the comparison is meaningless
     assert len(hw["counts"]) == len(CIRCUITS), "the file has a different set of circuits"
     assert all(sum(c.values()) == SHOTS for c in hw["counts"]), "the file has a different number of shots"
-    assert all(len(next(iter(c))) == qc.num_qubits for c, qc in zip(hw["counts"], CIRCUITS))
     return hw
 
 
