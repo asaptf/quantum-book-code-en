@@ -6,7 +6,7 @@
 
 <p align="center">
 <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-0A7860" alt="MIT license"></a>
-<img src="https://img.shields.io/badge/python-3.10%2B-3F39B5" alt="Python 3.10+">
+<img src="https://img.shields.io/badge/python-3.11%2B-3F39B5" alt="Python 3.11+">
 <img src="https://img.shields.io/badge/qiskit-2.6-3F39B5" alt="Qiskit 2.6">
 <img src="https://img.shields.io/badge/swift-6.0%2B-C9A23A" alt="Swift 6.0+">
 </p>
@@ -33,7 +33,7 @@ as well. Appendix C of the book covers installation in detail.
 
 ## Quick start: Python
 
-You need Python 3.10 or newer.
+You need Python 3.11 or newer.
 
 ```bash
 cd python

@@ -67,6 +67,6 @@ for n in [10, 16, 20, 24] {
     for q in 0..<n { big.h(q) }
     let ms = Date().timeIntervalSince(start) * 1000
     let kb = Double(16 << n) / 1024
-    let size = kb < 1024 ? "\(Int(kb)) KB" : "\(Int(kb / 1024)) MB"
+    let size = kb < 1024 ? "\(Int(kb)) KiB" : "\(Int(kb / 1024)) MiB"
     print("n = \(n): \(1 << n) amplitudes, \(size), H layer in \(String(format: "%.1f", ms)) ms")
 }
