@@ -13,6 +13,8 @@
 
 <p align="center"><a href="https://github.com/asaptf/quantum-book-code-ru">Русский</a> · <b>English</b> · <a href="https://github.com/asaptf/quantum-book-code-es">Español</a></p>
 
+<p align="center"><a href="https://www.amazon.com/dp/B0HTKGCNWL"><b>Get the book on Amazon</b></a></p>
+
 Examples from "Not Faster, Just Different: How Quantum Computers Really Work, and When You
 (Don't) Need One". The book is for programmers who want to work it out for themselves: how
 a machine that stores a vector of complex numbers and multiplies it by matrices actually
@@ -21,8 +23,8 @@ which it doesn't. No physics degree and no mysticism: the Python and Qiskit code
 laptop first and then on a real IBM quantum processor. The last chapters build a quantum
 simulator in Swift from scratch.
 
-The English edition is in preparation, and this is its code. Comments and program output
-are in English.
+This is the code for the English edition, [available on Amazon](https://www.amazon.com/dp/B0HTKGCNWL).
+Comments and program output are in English.
 
 > A quantum computer isn't a faster computer, it's a different one. It wins only where the
 > problem has structure that lets the paths to wrong answers cancel each other out. Such
