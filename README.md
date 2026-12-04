@@ -15,6 +15,8 @@
 
 <p align="center"><a href="https://www.amazon.com/dp/B0HTKGCNWL"><b>Get the book on Amazon</b></a></p>
 
+<p align="center"><b>Browser simulator:</b> <a href="https://asaptf.github.io/quantum-visual-sim/?lang=en">quantum circuits, amplitudes and interference</a> · <a href="https://github.com/asaptf/quantum-visual-sim">source code</a></p>
+
 Examples from "Not Faster, Just Different: How Quantum Computers Really Work, and When You
 (Don't) Need One". The book is for programmers who want to work it out for themselves: how
 a machine that stores a vector of complex numbers and multiplies it by matrices actually
@@ -32,6 +34,10 @@ Comments and program output are in English.
 
 Every example has been run: on a simulator, and Chapters 16 and 22 on a real IBM processor
 as well. Appendix C of the book covers installation in detail.
+
+If you'd rather not install Python yet, you can step through the examples from Chapters 1
+and 5–10 in the [browser simulator](https://asaptf.github.io/quantum-visual-sim/?lang=en): every amplitude is drawn as an arrow, so
+you can watch the paths cancel. Its code is open too: [quantum-visual-sim](https://github.com/asaptf/quantum-visual-sim).
 
 ## Quick start: Python
 
